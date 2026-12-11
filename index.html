@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiI+CiAgPHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMTIiIGZpbGw9IiMwZjdhNGQiLz4KICA8cmVjdCB4PSIxMDAiIHk9IjI0NCIgd2lkdGg9IjMxMiIgaGVpZ2h0PSIyNCIgcng9IjEyIiBmaWxsPSIjZmZmZmZmIi8+CiAgPHJlY3QgeD0iMTMyIiB5PSIxNjgiIHdpZHRoPSI0NCIgaGVpZ2h0PSIxNzYiIHJ4PSIxNCIgZmlsbD0iI2ZmZmZmZiIvPgogIDxyZWN0IHg9IjMzNiIgeT0iMTY4IiB3aWR0aD0iNDQiIGhlaWdodD0iMTc2IiByeD0iMTQiIGZpbGw9IiNmZmZmZmYiLz4KICA8cmVjdCB4PSI4NCIgeT0iMjAwIiB3aWR0aD0iMzYiIGhlaWdodD0iMTEyIiByeD0iMTIiIGZpbGw9IiNmZmZmZmYiLz4KICA8cmVjdCB4PSIzOTIiIHk9IjIwMCIgd2lkdGg9IjM2IiBoZWlnaHQ9IjExMiIgcng9IjEyIiBmaWxsPSIjZmZmZmZmIi8+Cjwvc3ZnPgo=">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="theme-color" content="#0f7a4d">
+<link rel="manifest" href="manifest.json">
+<style>html{color-scheme:light}body{margin:0}</style>
+<title>برنامج الجيم</title>
+<meta name="claude:search" content="Arabic (Algerian dialect) daily gym planner that changes automatically every day. Shows today's workout, jogging or rest plan from a weekly split, a checklist, a counter for the 16 monthly gym sessions, an editor to change the weekly program, subscription payment date and days left, meals to eat before and after training, and foods to avoid.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap">
+<style>
+/* Layout: one column. Header with yesterday/today/tomorrow, subscription, today's plan (changes daily), food, week table */
+:root{
+  --bg:#f3f5f2; --surface:#ffffff; --fg:#14201a; --muted:#5b6a62; --line:#dbe2dd;
+  --accent:#0f7a4d; --accent-fg:#ffffff; --warn:#b4491f; --soft:#e4f1ea;
+  --font:'Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1511; --surface:#16201a; --fg:#e8f0eb; --muted:#9db0a4; --line:#27352d;
+    --accent:#3fcf8e; --accent-fg:#06180f; --warn:#ff9a6b; --soft:#1b2c23; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1511; --surface:#16201a; --fg:#e8f0eb; --muted:#9db0a4; --line:#27352d;
+  --accent:#3fcf8e; --accent-fg:#06180f; --warn:#ff9a6b; --soft:#1b2c23; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:16px;line-height:1.7;
+  padding-block:24px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:680px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+h1{font-size:2rem;font-weight:800;line-height:1.25;margin:0;text-wrap:balance}
+h2{font-size:1.2rem;font-weight:800;margin:0 0 10px}
+p{margin:0}
+.sub{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:.9rem}
+.chip b{color:var(--accent)}
+.chip.now{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.chip.now b{color:inherit}
+.why{background:var(--soft);border-radius:10px;padding:14px 16px}
+.list{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden}
+.row{display:flex;gap:12px;align-items:center;padding:12px 14px;border-bottom:1px solid var(--line);cursor:pointer;min-width:0}
+.row:last-child{border-bottom:0}
+.row input{width:22px;height:22px;accent-color:var(--accent);flex:none}
+.row .name{flex:1;min-width:0;font-weight:600}
+.row .name small{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
+.row .sets{font-variant-numeric:tabular-nums;font-weight:800;color:var(--accent);white-space:nowrap}
+.row:has(input:checked) .name{text-decoration:line-through;color:var(--muted)}
+.row:has(input:focus-visible){outline:2px solid var(--accent);outline-offset:-2px}
+.progress{display:flex;align-items:center;gap:12px;margin-top:10px;color:var(--muted);font-size:.9rem}
+.bar{flex:1;height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .25s}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-width:0}
+.card h3{margin:0 0 4px;font-size:1rem;font-weight:800}
+.card .when{color:var(--muted);font-size:.85rem;margin-bottom:6px}
+ul{margin:0;padding:0 18px 0 0}
+li{margin-bottom:2px}
+.yes h3{color:var(--accent)}
+.no h3{color:var(--warn)}
+.note{font-size:.9rem;color:var(--muted)}
+.sub-box{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}
+.sub-box .big{font-size:2.2rem;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums;color:var(--accent)}
+.sub-box .big.soon{color:var(--warn)}
+.sub-box .lbl{color:var(--muted);font-size:.85rem}
+.sub-box .dates{display:flex;flex-direction:column;gap:2px;min-width:0}
+.sub-edit{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;padding-top:12px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+.sub-edit input{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:4px 8px}
+.sess{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.sess-top{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;margin-bottom:8px}
+.sess-top b{color:var(--accent);font-variant-numeric:tabular-nums}
+.sess-btns{display:flex;gap:8px}
+.sess-btns button{font:inherit;font-weight:600;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:4px 14px;cursor:pointer;min-height:40px}
+.sess-btns button#sessPlus{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.sess-btns button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wk{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line);min-width:0}
+.wk:last-child{border-bottom:0}
+.wk span:last-child{text-align:left;min-width:0}
+.wk.rest{color:var(--muted)}
+.wk.today{background:var(--soft);font-weight:800}
+.wk.today span:first-child::after{content:" · اليوم";color:var(--accent)}
+.sec-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.sec-head h2{margin:0}
+.btn{font:inherit;font-weight:600;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:4px 14px;cursor:pointer;min-height:40px}
+.btn.primary{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.editor{margin-top:12px}
+.ed-grid{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 10px;align-items:start;margin-top:8px}
+.ed-grid label{padding-top:6px;font-size:.9rem;color:var(--muted)}
+.ed-grid input,.ed-grid select,.ed-grid textarea{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 10px;width:100%;min-width:0}
+.ed-grid textarea{unicode-bidi:plaintext;line-height:1.6}
+.ed-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+
+</head>
+<body>
+<div class="wrap" dir="rtl" lang="ar">
+  <header>
+    <h1 id="h1">برنامج اليوم</h1>
+    <p class="sub" id="dateLine"></p>
+    <div class="chips" id="chips"></div>
+  </header>
+
+  <section class="card" id="sub">
+    <h2>اشتراك الجيم</h2>
+    <div class="sub-box">
+      <div class="dates">
+        <span>خلصت في: <b id="paid">9 ديسمبر 2026</b></span>
+        <span>الخلاص الجاي: <b id="next">9 جانفي 2027</b></span>
+      </div>
+      <div>
+        <div class="big" id="left">29</div>
+        <div class="lbl" id="leftLbl">يوم باقي</div>
+      </div>
+    </div>
+    <div class="sess">
+      <div class="sess-top">
+        <span>الحصص: <b id="sessDone">0</b> من 16 · بقاو <b id="sessLeft">16</b></span>
+        <span class="sess-btns"><button type="button" id="sessMinus" aria-label="نقص حصة">−</button><button type="button" id="sessPlus">+ حصة</button></span>
+      </div>
+      <div class="bar"><i id="sessFill"></i></div>
+    </div>
+    <button type="button" class="btn" id="subEditBtn" style="margin-top:12px">تعديل وقت الخلاص</button>
+    <div class="sub-edit" id="subEdit" hidden>
+      <label for="paidIn">تاريخ آخر خلاص:</label>
+      <input type="date" id="paidIn" value="2026-12-09">
+      <button type="button" class="btn primary" id="subDone">تم</button>
+    </div>
+  </section>
+
+  <section class="why"><p id="why"></p></section>
+
+  <section>
+    <h2 id="todayH">تمرين اليوم</h2>
+    <div class="list" id="list"></div>
+    <div class="progress"><div class="bar"><i id="fill"></i></div><span id="count">0 / 0</span></div>
+    <p class="note" id="todayNote" style="margin-top:10px"></p>
+  </section>
+
+  <section>
+    <h2>واش تاكل اليوم</h2>
+    <div class="grid" id="food"></div>
+  </section>
+
+  <section class="grid">
+    <div class="card yes"><h3>كُل</h3>
+      <ul><li>دجاج، بيض، تون، حوت</li><li>عدس، حمص، فول</li><li>شوفان، رز، كسكسي، بطاطا</li><li>موز، تمر، تفاح، برتقال</li><li>حليب، لبن، ياغورت</li><li>خضرة، وزيت زيتون بقدر</li></ul></div>
+    <div class="card no"><h3>قلّل ولا بعّد</h3>
+      <ul><li>المشروبات الغازية والعصير المعلب</li><li>المقلي والفريت</li><li>الحلويات: قلب اللوز، مقروط، قاطو</li><li>الفاست فود والصوص الثقيل</li><li>مشروبات الطاقة</li><li>ماكلة كبيرة قبل التمرين أو قبل النوم</li></ul></div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>برنامج الأسبوع</h2><button type="button" class="btn" id="editBtn">تعديل البروغرام</button></div>
+    <div class="list" id="week"></div>
+    <div class="card editor" id="editor" hidden>
+      <h3>تعديل البروغرام</h3>
+      <div class="ed-grid">
+        <label for="edDay">اليوم</label><select id="edDay"></select>
+        <label for="edKind">النوع</label><select id="edKind"><option value="gym">جيم</option><option value="run">جري</option><option value="rest">راحة</option></select>
+        <label for="edTitle">الاسم</label><input id="edTitle" type="text">
+        <label for="edMin">المدة</label><input id="edMin" type="text" placeholder="مثلا: حوالي ساعة">
+        <label for="edWhy">ملاحظة</label><textarea id="edWhy" rows="2"></textarea>
+        <label for="edItems">التمارين</label><textarea id="edItems" rows="10"></textarea>
+      </div>
+      <p class="note" style="margin-top:8px">كل سطر تمرين، هكذا: الاسم | تفصيل | سيريات. التفصيل والسيريات اختياريين.</p>
+      <div class="ed-btns">
+        <button type="button" class="btn primary" id="edSave">حفظ</button>
+        <button type="button" class="btn" id="edReset">رجّع هذا اليوم للأصل</button>
+        <button type="button" class="btn" id="edClose">سكر</button>
+      </div>
+      <p class="note" id="edMsg" role="status" style="margin-top:8px"></p>
+    </div>
+    <p class="note" style="margin-top:10px"><span id="wkNote"></span> كل أسبوعين زيد شوية في الوزن إذا خدمت كل التكرارات بحركة نقية. كي تفوتك حصة، ما تعوضهاش في نفس اليوم، كمل البرنامج بالترتيب.</p>
+  </section>
+
+  <p class="note">هذا برنامج عام للمبتدئ والمتوسط. إذا عندك مرض ولا إصابة، استشير طبيب قبل ما تزيد في الشدة.</p>
+</div>
+
+<script>
+(function(){
+  var MONTHS=['جانفي','فيفري','مارس','أفريل','ماي','جوان','جويلية','أوت','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+  var WD=['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+  var NOTE={
+    gym:'اختار وزن يخليك تعيّا في آخر 2 تكرارات، ولكن بحركة نقية. ما تحبسش النفس. إذا حسيت وجع حاد حبس التمرين.',
+    run:'جري بسرعة تنجم تهدر فيها. إذا حسيت وجع في الركبة ولا الكعب، حبس وامشي.',
+    rest:'الراحة جزء من البرنامج، العضلات تكبر فيها. ما تفوتهاش.'
+  };
+  var RUN=[
+    ['تسخين','مشي سريع','5 د'],
+    ['جري','بسرعة تنجم تهدر فيها','30-45 د'],
+    ['باش تبدل','دقيقة جري سريع ودقيقتين خفيف','6 مرات'],
+    ['تبريد','مشي هادي','5 د'],
+    ['تمدد للرجلين','','5 د'],
+    ['ماء','كاس قبل الجري، وشرب شوية وقت الجري','']
+  ];
+  var REST=[
+    ['مشي خفيف','','20-30 د'],
+    ['تمدد','ظهر، رجلين، كتف','10 د'],
+    ['ماء','','2-3 لتر'],
+    ['نوم','','7-8 س'],
+    ['بروتين في كل ماكلة','بيض، دجاج، تون، عدس','']
+  ];
+  var DEF={
+    6:{t:'صدر + تريسبس',k:'gym',min:'حوالي ساعة وربع',
+      why:'اليوم الصدر مع التريسبس. نبدأو بالصدر وإنت عندك طاقة، وبعدو التريسبس.',
+      items:[['إحماء','5 دقايق كارديو خفيف + دوران الكتفين','8 د'],['Bench press','راحة 90 ثانية','4 × 8-10'],['Incline dumbbell press','راحة 75 ثانية','3 × 10'],['Chest press machine أو Dips','راحة 75 ثانية','3 × 10'],['Cable fly','راحة 45 ثانية','3 × 12'],['Triceps pushdown','راحة 45 ثانية','3 × 12'],['Overhead triceps extension','راحة 45 ثانية','3 × 12'],['Skull crushers','راحة 45 ثانية','2 × 12'],['تمدد','صدر وتريسبس','5 د']]},
+    0:{t:'رجلين',k:'gym',min:'حوالي ساعة وربع',
+      why:'اليوم الرجلين، أكبر عضلات في الجسم. ركز على النزول النقي في السكوات قبل ما تزيد الوزن.',
+      items:[['إحماء','دراجة ولا مشي سريع + دوران الركبتين والوركين','8 د'],['Squat','راحة 90 ثانية','4 × 8-10'],['Leg press','راحة 75 ثانية','3 × 10-12'],['Romanian deadlift','ظهر مستقيم، راحة 75 ثانية','3 × 10'],['Leg extension','راحة 45 ثانية','3 × 12'],['Leg curl','راحة 45 ثانية','3 × 12'],['Calf raises','راحة 30 ثانية','4 × 15'],['تمدد','فخذ، عضلة خلفية، سمانة','5 د']]},
+    1:{t:'راحة',k:'rest',
+      why:'اليوم راحة. بعد الرجلين العضلات تحتاج تتصلح، وتنجم تمشي وتمدد باش يخف الوجع.',items:REST},
+    2:{t:'كتف + ذراعين',k:'gym',min:'حوالي ساعة وربع',
+      why:'اليوم الكتف مع الذراعين. البايسبس والتريسبس خدمو في الظهر والصدر، فخلي وزن الذراعين متوسط.',
+      items:[['إحماء','5 دقايق كارديو خفيف + دوران الكتفين والمعصمين','8 د'],['Shoulder press','راحة 90 ثانية','4 × 8-10'],['Lateral raises','وزن خفيف، حركة بطيئة، راحة 45 ثانية','3 × 12-15'],['Rear delt fly','راحة 45 ثانية','3 × 15'],['Barbell curl','راحة 60 ثانية','3 × 10'],['Close-grip bench press','راحة 75 ثانية','3 × 10'],['Hammer curl','راحة 45 ثانية','3 × 12'],['Triceps pushdown','راحة 45 ثانية','3 × 12'],['Overhead triceps extension','راحة 45 ثانية','2 × 12'],['تمدد','كتف وذراعين','5 د']]},
+    3:{t:'ظهر + بايسبس',k:'gym',min:'حوالي ساعة وربع',
+      why:'اليوم الظهر مع البايسبس. الرجلين والصدر ارتاحو، ونبدأو بالظهر وبعدو البايسبس.',
+      items:[['إحماء','5 دقايق كارديو خفيف + سحب خفيف','8 د'],['Lat pulldown','راحة 75 ثانية','4 × 10'],['Seated cable row','راحة 75 ثانية','4 × 10'],['One-arm dumbbell row','راحة 60 ثانية','3 × 10'],['Straight-arm pulldown','راحة 45 ثانية','3 × 12'],['Face pull','راحة 45 ثانية','3 × 15'],['Back extension','راحة 45 ثانية','3 × 12'],['Barbell curl','راحة 60 ثانية','3 × 10'],['Hammer curl','راحة 45 ثانية','3 × 12'],['تمدد','ظهر وذراعين','5 د']]},
+    4:{t:'راحة',k:'rest',
+      why:'اليوم راحة. غدوة الجري، فنام مليح وكُل كارب الليلة.',items:REST},
+    5:{t:'فوتينغ',k:'run',min:'30 إلى 45 دقيقة',
+      why:'اليوم جري. بعد يوم الراحة رجليك جاهزين، وما تبدأش بسرعة قصوى من الأول.',items:RUN}
+  };
+  var D=loadProg();
+  var FOOD={
+    gym:[['قبل التمرين','ساعة إلى ساعتين قبل',['رز ولا خبز ولا كسكسي شوية','دجاج ولا بيض','موزة ولا 3 تمرات']],
+         ['بعد التمرين','في ظرف ساعة',['دجاج ولا تون ولا بيض','رز ولا كسكسي ولا بطاطا مسلوقة','خضرة وماء بزاف']]],
+    run:[['قبل الجري','ساعة قبل، وخفيفة',['موزة ولا 3 تمرات','خبز بالعسل ولا شوفان خفيف','كاس ماء، وما تاكلش ثقيل']],
+         ['بعد الجري','في ظرف ساعة',['دجاج ولا تون ولا بيض','رز ولا كسكسي ولا بطاطا مسلوقة','خضرة وماء بزاف']]],
+    rest:[['فطور اليوم','',['بيض ولا شوفان بالحليب','خبز كامل ولا تمر','كاس ماء']],
+          ['غدا اليوم','',['دجاج ولا حوت ولا عدس','رز ولا كسكسي بقدر','خضرة بزاف']]]
+  };
+  var DINNER={
+    gym:['بروتين: دجاج ولا حوت ولا بيض','كارب: رز ولا كسكسي ولا بطاطا','خضرة، وخفيف في الزيت'],
+    run:['كارب: مقرونة ولا رز ولا كسكسي','دجاج ولا حوت','خفيف في الزيت، وما تباتش مشبع بزاف'],
+    rest:['شوربة ولا خضرة','بروتين خفيف: بيض ولا تون','قلّل النشويات والحلويات']
+  };
+  var TOMORROW_WORD={gym:'جيم',run:'جري',rest:'راحة'};
+
+  function $(id){return document.getElementById(id)}
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function loadProg(){
+    var p=JSON.parse(JSON.stringify(DEF));
+    try{
+      var s=JSON.parse(localStorage.getItem('gym-program')||'null');
+      if(s)for(var d=0;d<7;d++){
+        var x=s[d];
+        if(x&&typeof x.t==='string'&&/^(gym|run|rest)$/.test(x.k)&&Array.isArray(x.items)&&x.items.length&&x.items.every(Array.isArray))p[d]=x;
+      }
+    }catch(e){}
+    return p;
+  }
+  function saveProg(){try{localStorage.setItem('gym-program',JSON.stringify(D))}catch(e){}}
+  function pad(n){return n<10?'0'+n:''+n}
+  function ymd(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())}
+  function fmt(d){return d.getDate()+' '+MONTHS[d.getMonth()]+' '+d.getFullYear()}
+  function li(a){return '<ul>'+a.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'}
+
+  var shownDay='';
+  var boxes=[];
+
+  function renderChecklist(items,key){
+    var saved=[];
+    try{saved=JSON.parse(localStorage.getItem(key)||'[]')}catch(e){}
+    var list=$('list');
+    list.innerHTML='';
+    boxes=[];
+    items.forEach(function(it,i){
+      var lab=document.createElement('label');lab.className='row';
+      var cb=document.createElement('input');cb.type='checkbox';cb.checked=!!saved[i];
+      var nm=document.createElement('span');nm.className='name';nm.textContent=it[0];
+      if(it[1]){var sm=document.createElement('small');sm.textContent=it[1];nm.appendChild(sm)}
+      var st=document.createElement('span');st.className='sets';st.textContent=it[2];
+      lab.appendChild(cb);lab.appendChild(nm);lab.appendChild(st);
+      list.appendChild(lab);
+      cb.addEventListener('change',function(){updateProgress(key)});
+      boxes.push(cb);
+    });
+    updateProgress(key,true);
+  }
+  function updateProgress(key,skipSave){
+    var n=boxes.filter(function(b){return b.checked}).length;
+    $('count').textContent=n+' / '+boxes.length;
+    $('fill').style.width=(boxes.length?n/boxes.length*100:0)+'%';
+    if(skipSave)return;
+    try{localStorage.setItem(key,JSON.stringify(boxes.map(function(b){return b.checked})))}catch(e){}
+  }
+
+  function renderDay(){
+    var now=new Date();
+    var key='gym-day-'+ymd(now);
+    shownDay=ymd(now);
+    var dow=now.getDay();
+    var td=D[dow],yd=D[(dow+6)%7],tm=D[(dow+1)%7];
+    $('h1').textContent=td.k==='gym'?'اليوم جيم: '+td.t:(td.k==='run'?'اليوم فوتينغ':'اليوم راحة');
+    $('dateLine').textContent=WD[dow]+' '+fmt(now)+(td.min?' · '+td.min:'');
+    $('chips').innerHTML=
+      '<span class="chip">البارح: <b>'+esc(yd.t)+'</b></span>'+
+      '<span class="chip now">اليوم: <b>'+esc(td.t)+'</b></span>'+
+      '<span class="chip">غدوة: <b>'+esc(tm.t)+'</b></span>';
+    $('why').textContent=td.why||'';
+    $('why').parentNode.hidden=!td.why;
+    $('todayH').textContent=td.k==='gym'?'تمرين اليوم: '+td.t:(td.k==='run'?'الفوتينغ تاع اليوم':'برنامج الراحة');
+    $('todayNote').textContent=NOTE[td.k];
+    renderChecklist(td.items,key);
+
+    var f=FOOD[td.k],h='';
+    f.forEach(function(c){
+      h+='<div class="card"><h3>'+c[0]+'</h3>'+(c[1]?'<div class="when">'+c[1]+'</div>':'')+li(c[2])+'</div>';
+    });
+    h+='<div class="card"><h3>عشا الليلة</h3><div class="when">خاطر غدوة '+TOMORROW_WORD[tm.k]+'</div>'+li(DINNER[tm.k])+'</div>';
+    $('food').innerHTML=h;
+
+    var order=[6,0,1,2,3,4,5],wk='';
+    order.forEach(function(d){
+      var x=D[d];
+      wk+='<div class="wk'+(x.k==='rest'?' rest':'')+(d===dow?' today':'')+'"><span>'+WD[d]+'</span><span>'+esc(x.t)+'</span></div>';
+    });
+    $('week').innerHTML=wk;
+    var gymN=order.filter(function(d){return D[d].k==='gym'}).length;
+    $('wkNote').textContent=gymN+' حصص جيم في الأسبوع، يعني '+(gymN*4)+' في الشهر، واشتراكك 16 حصة.';
+    renderSub();
+  }
+
+  var paidIn=$('paidIn');
+  try{var sv=localStorage.getItem('gym-paid-date');if(sv)paidIn.value=sv}catch(e){}
+  function renderSub(){
+    var p=paidIn.value.split('-');
+    if(p.length!==3)return;
+    var paid=new Date(+p[0],+p[1]-1,+p[2]);
+    var nm=paid.getMonth()+1,ny=paid.getFullYear();
+    if(nm>11){nm=0;ny++}
+    var last=new Date(ny,nm+1,0).getDate();
+    var next=new Date(ny,nm,Math.min(paid.getDate(),last));
+    var now=new Date();
+    var today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+    var days=Math.round((next-today)/86400000);
+    $('paid').textContent=fmt(paid);
+    $('next').textContent=fmt(next);
+    var big=$('left'),lbl=$('leftLbl');
+    big.classList.toggle('soon',days<=3);
+    if(days>0){big.textContent=days;lbl.textContent=days<=3?'يوم باقي، قرب الخلاص':'يوم باقي'}
+    else if(days===0){big.textContent='اليوم';lbl.textContent='يوم الخلاص'}
+    else{big.textContent=Math.abs(days);lbl.textContent='يوم تأخير'}
+  }
+
+  var TOTAL=16,sessN=0;
+  function sKey(){return 'gym-sessions-'+paidIn.value}
+  function renderSess(){
+    $('sessDone').textContent=sessN;
+    $('sessLeft').textContent=Math.max(TOTAL-sessN,0);
+    $('sessFill').style.width=Math.min(sessN/TOTAL*100,100)+'%';
+  }
+  function loadS(){
+    try{sessN=parseInt(localStorage.getItem(sKey())||'0',10)||0}catch(e){sessN=0}
+    renderSess();
+  }
+  function setS(n){
+    sessN=Math.max(0,Math.min(TOTAL,n));
+    try{localStorage.setItem(sKey(),String(sessN))}catch(e){}
+    renderSess();
+  }
+  $('sessPlus').addEventListener('click',function(){setS(sessN+1)});
+  $('sessMinus').addEventListener('click',function(){setS(sessN-1)});
+  paidIn.addEventListener('change',function(){
+    try{localStorage.setItem('gym-paid-date',paidIn.value)}catch(e){}
+    renderSub();
+    loadS();
+  });
+
+  var edDay=$('edDay');
+  [6,0,1,2,3,4,5].forEach(function(d){var o=document.createElement('option');o.value=d;o.textContent=WD[d];edDay.appendChild(o)});
+  function msg(t){$('edMsg').textContent=t}
+  function fillEd(){
+    var x=D[+edDay.value];
+    $('edKind').value=x.k;$('edTitle').value=x.t;$('edMin').value=x.min||'';$('edWhy').value=x.why||'';
+    $('edItems').value=x.items.map(function(it){return it[0]+' | '+(it[1]||'')+' | '+(it[2]||'')}).join('\n');
+  }
+  function parseItems(t){
+    return t.split('\n').map(function(l){return l.trim()}).filter(Boolean).map(function(l){
+      var p=l.split('|').map(function(s){return s.trim()});
+      return [p[0]||'',p[1]||'',p[2]||''];
+    }).filter(function(a){return a[0]});
+  }
+  edDay.addEventListener('change',function(){msg('');fillEd()});
+  $('editBtn').addEventListener('click',function(){
+    var e=$('editor');
+    e.hidden=!e.hidden;
+    if(!e.hidden){edDay.value=String(new Date().getDay());msg('');fillEd();e.scrollIntoView({block:'nearest'})}
+  });
+  $('edClose').addEventListener('click',function(){$('editor').hidden=true});
+  $('edSave').addEventListener('click',function(){
+    var d=+edDay.value,t=$('edTitle').value.trim(),items=parseItems($('edItems').value);
+    if(!t){msg('اكتب اسم اليوم.');return}
+    if(!items.length){msg('زيد تمرين واحد على الأقل.');return}
+    D[d]={t:t,k:$('edKind').value,min:$('edMin').value.trim(),why:$('edWhy').value.trim(),items:items};
+    saveProg();renderDay();msg('تحفظ '+WD[d]+'.');
+  });
+  $('edReset').addEventListener('click',function(){
+    var d=+edDay.value;
+    D[d]=JSON.parse(JSON.stringify(DEF[d]));
+    saveProg();renderDay();fillEd();msg('رجع '+WD[d]+' للأصل.');
+  });
+
+  $('subEditBtn').addEventListener('click',function(){var e=$('subEdit');e.hidden=!e.hidden;if(!e.hidden)paidIn.focus()});
+  $('subDone').addEventListener('click',function(){$('subEdit').hidden=true});
+
+  renderDay();
+  loadS();
+
+  function checkNewDay(){if(ymd(new Date())!==shownDay)renderDay()}
+  setInterval(checkNewDay,60000);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)checkNewDay()});
+})();
+</script>
+
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}</script>
+</body>
+</html>
