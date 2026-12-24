@@ -441,6 +441,7 @@ html[data-bg="grid"] body::before{content:"";position:fixed;inset:0;z-index:-1;p
           <div class="btnrow"><button type="button" class="btn primary" id="bkYes">إيه، بدّل بياناتي</button><button type="button" class="btn" id="bkNo">إلغاء</button></div>
         </div>
         <p class="note" id="bkMsg" role="status" style="margin-top:8px"></p>
+        <p class="note" id="swStatus" role="status"></p>
       </section>
 
       <p class="note">هذا برنامج عام للمبتدئ والمتوسط. إذا عندك مرض ولا إصابة، استشير طبيب قبل ما تزيد في الشدة. البيانات تتحفظ في هذا الجهاز وهذا المتصفح فقط.</p>
@@ -1596,6 +1597,7 @@ html[data-bg="grid"] body::before{content:"";position:fixed;inset:0;z-index:-1;p
     $('editor').hidden=true;
   }
   renderMuscles();renderAll();route();
+  try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
 
   function checkNewDay(){if(ymd(new Date())!==shownDay){renderToday();renderProgram();renderTips();renderSub();renderWater();$('rDate').value=ymd(new Date())}}
   setInterval(checkNewDay,60000);
@@ -1603,6 +1605,14 @@ html[data-bg="grid"] body::before{content:"";position:fixed;inset:0;z-index:-1;p
 })();
 </script>
 
-<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}</script>
+<script>(function(){function st(t){var e=document.getElementById("swStatus");if(e)e.textContent=t}
+if(window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform()){st("تطبيق أندرويد: الملفات داخل التطبيق، يخدم بدون نت دايما.");return}
+if(!("serviceWorker" in navigator)){st("العمل بدون نت: المتصفح ما يدعمش.");return}
+window.addEventListener("load",function(){
+navigator.serviceWorker.register("sw.js").then(function(){return navigator.serviceWorker.ready}).then(function(){
+return caches.match("./index.html")}).then(function(r){
+st(r?"العمل بدون نت: جاهز ✓":"العمل بدون نت: التطبيق ما تخزنش بعد. خليه مفتوح شوية وأنت على نت، وعاود فتحو.")
+}).catch(function(e){st("العمل بدون نت: ما تسجلش ("+(e&&e.message?e.message:e)+"). تأكد أن sw.js موجود في المستودع.")})
+})})()</script>
 </body>
 </html>
